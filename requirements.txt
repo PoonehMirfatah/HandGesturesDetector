@@ -1,0 +1,4 @@
+ultralytics==8.4.218
+onnx>=1.15
+onnxruntime>=1.19
+

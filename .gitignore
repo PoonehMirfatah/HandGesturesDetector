@@ -1,0 +1,9 @@
+.runtime/
+.venv/
+__pycache__/
+recordings/
+dataset/
+runs/
+*.pt
+*.onnx
+
